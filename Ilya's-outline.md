@@ -1,5 +1,6 @@
 1. [[Pitch]]
 2. [[What do I get]]
 3. [[Who is doing this]]
+4. [[Member Loans]]
 4. [[What info do you want]]
 5. [[What next]]
