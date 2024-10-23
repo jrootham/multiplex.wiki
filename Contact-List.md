@@ -6,5 +6,6 @@
 |Iler,Campbell|Lawyer|Ted Hyland|thyland@ilercampbell.com|
 ||Architect|||
 ||Real Estate|Matt Wood|matt.wood@royallepage.ca|
+|Impact|Co-op Support|Michael Norris|michael.norris@impact-on.com|
 
 
